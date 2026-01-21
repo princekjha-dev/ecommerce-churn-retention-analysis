@@ -1,0 +1,46 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data Files (keep tracked CSVs in git, exclude large processed files)
+*.xlsx
+*.xlsm
+*.xls
+*.csv.bak
+*.parquet
+
+# Output & Cache
+outputs/
+*.log
+.cache/
+
+# Environment
+.env
+.env.local
